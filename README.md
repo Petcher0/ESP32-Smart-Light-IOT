@@ -27,17 +27,32 @@ A Wi-Fi-controlled smart lighting prototype built in **2023** using an **ESP32**
 
 ## Prototype & Demo
 
-| Hardware Wiring | Finished Prototype |
-| :---: | :---: |
-| <img src="images/Wiring.png" alt="Wiring" height="220"> | <img src="images/Prototype.png" alt="Prototype" height="220"> |
-
-| Remote Off (Blynk App) | Remote On (Blynk App) |
-| :---: | :---: |
-| <img src="images/Demo_Off.png" alt="Demo Off" height="220"> | <img src="images/Demo_On.png" alt="Demo On" height="220"> |
-
-| Scheduled On (Blynk Timer) | Scheduled Off (Blynk Timer) |
-| :---: | :---: |
-| <img src="images/Demo_Timer_On.png" alt="Timer On" height="220"> | <img src="images/Demo_Timer_Off.png" alt="Timer Off" height="220"> |
+<table>
+  <tr>
+    <th align="center">Hardware Wiring</th>
+    <th align="center">Finished Prototype</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/Wiring.png" alt="Wiring" width="310"></td>
+    <td align="center"><img src="images/Prototype.png" alt="Prototype" width="310"></td>
+  </tr>
+  <tr>
+    <th align="center">Remote Off (Blynk App)</th>
+    <th align="center">Remote On (Blynk App)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/Demo_Off.png" alt="Demo Off" width="310"></td>
+    <td align="center"><img src="images/Demo_On.png" alt="Demo On" width="310"></td>
+  </tr>
+  <tr>
+    <th align="center">Scheduled On (Blynk Timer)</th>
+    <th align="center">Scheduled Off (Blynk Timer)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/Demo_Timer_On.png" alt="Timer On" width="310"></td>
+    <td align="center"><img src="images/Demo_Timer_Off.png" alt="Timer Off" width="310"></td>
+  </tr>
+</table>
 
 ---
 
