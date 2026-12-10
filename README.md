@@ -7,7 +7,7 @@ A Wi-Fi-controlled smart lighting prototype built in **2023** using an **ESP32**
 ---
 
 ## Features
-* **Remote On/Off Control**: Toggle the LED panel over Wi-Fi from a mobile app using Blynk Virtual Pins (`V0`, `V4`).
+* **Remote On/Off Control**: Toggle the LED panel over Wi-Fi from a mobile app using Blynk Virtual Pin (`V0`).
 * **Scheduled Automation**: Supports timed on/off schedules through Blynk automation rules.
 * **Portable Power & Manual Override**: Powered by a Lithium 18650 battery with a Micro USB charging board and a physical toggle switch.
 
