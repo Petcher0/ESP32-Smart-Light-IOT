@@ -27,15 +27,17 @@ A Wi-Fi-controlled smart lighting prototype built in **2023** using an **ESP32**
 
 ## Prototype & Demo
 
-| Hardware Wiring | Finished Prototype | Remote Off (Blynk App) | Remote On (Blynk App) |
-| :---: | :---: | :---: | :---: |
-| ![Wiring](images/Wiring.png) | ![Prototype](images/Prototype.png) | ![Demo Off](images/Demo_Off.png) | ![Demo On](images/Demo_On.png) |
-
-**Scheduled Automation Test (Blynk Timer):**
-
-| Scheduled On | Scheduled Off |
+| Hardware Wiring | Finished Prototype |
 | :---: | :---: |
-| ![Timer On](images/Demo_Timer_On.png) | ![Timer Off](images/Demo_Timer_Off.png) |
+| <img src="images/Wiring.png" alt="Wiring" height="220"> | <img src="images/Prototype.png" alt="Prototype" height="220"> |
+
+| Remote Off (Blynk App) | Remote On (Blynk App) |
+| :---: | :---: |
+| <img src="images/Demo_Off.png" alt="Demo Off" height="220"> | <img src="images/Demo_On.png" alt="Demo On" height="220"> |
+
+| Scheduled On (Blynk Timer) | Scheduled Off (Blynk Timer) |
+| :---: | :---: |
+| <img src="images/Demo_Timer_On.png" alt="Timer On" height="220"> | <img src="images/Demo_Timer_Off.png" alt="Timer Off" height="220"> |
 
 ---
 
